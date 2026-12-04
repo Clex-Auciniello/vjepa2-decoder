@@ -1,0 +1,3 @@
+[submodule "repos/jepa-wms"]
+	path = repos/jepa-wms
+	url = https://github.com/facebookresearch/jepa-wms.git

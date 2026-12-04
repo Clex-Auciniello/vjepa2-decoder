@@ -1,0 +1,55 @@
+# Model checkpoints and weights
+/checkpoints/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Generated outputs
+/outputs/
+/logs/
+/debug_decode/
+/archive_e4/
+*.log
+slurm-*.out
+slurm-*.err
+
+# Hugging Face cache
+/hf_cache/
+.cache/
+
+# Datasets and serialized data
+*.pkl
+*.tfrecord
+*.npz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+rclone.conf
+credentials.json
+client_secret*.json
+
+# Operating system
+.DS_Store
+Thumbs.db
